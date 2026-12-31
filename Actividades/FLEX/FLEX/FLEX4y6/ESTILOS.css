@@ -1,0 +1,67 @@
+
+
+.container{
+    display: flex;
+    width: 600px;
+    height: 30px;
+    flex-direction: row;
+    border: 3px solid red;
+    flex-wrap: nowrap;
+    margin-left: 100px;
+    color: white;
+    font-size: 30px;
+    gap: 0px;
+    text-align: center;
+
+    
+
+}
+
+.container div {
+    flex: 1;
+
+}
+
+div.box1{
+    background-color: violet;
+
+}
+
+div.box2 {
+ background-color: aqua;
+
+}
+
+div.box3 {
+    background-color: tomato;
+}
+
+div.box4 {
+    background-color: blue;
+}
+
+div.box5 {
+    background-color: rgb(201, 224, 69);
+    order: -1;
+}
+
+div.box6 {
+    background-color: slateblue;
+    order: 1;
+}
+
+div.box7 {
+    background-color: rgb(70, 202, 44);
+}
+
+div.box8 {
+    background-color: rgb(163, 42, 78);
+}
+
+div.box9{
+    background-color: rgb(176, 218, 28);
+}
+
+div.box10 {
+    background-color: rgb(53, 167, 148);
+}

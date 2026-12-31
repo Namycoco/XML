@@ -1,0 +1,115 @@
+body {
+    /* Fondo azul oscuro para dar un aspecto moderno */
+    background: linear-gradient(135deg, #080b1a, #101d35);
+
+    /* Elimina los márgenes que añade el navegador */
+    margin: 0;
+
+    /* Ocupa como mínimo toda la altura de la pantalla */
+    min-height: 100vh;
+
+    /* Activa Flexbox para colocar los elementos fácilmente */
+    display: flex;
+
+    /* Centra el contenedor horizontalmente */
+    justify-content: center;
+
+    /* Centra el contenedor verticalmente */
+    align-items: center;
+
+    /* Define el tipo de letra de toda la página */
+    font-family: Arial, sans-serif;
+
+    /* Color de texto predeterminado */
+    color: #e2e8f0;
+}
+
+.cabecera {
+
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+
+.contenedor {
+    /* Fondo oscuro ligeramente más claro que el fondo general */
+    background-color: #151d30;
+
+    /* Espacio interior entre el contenido y los bordes */
+    padding: 35px;
+
+    /* Borde fino de color azul grisáceo */
+    border: 1px solid #263650;
+
+    /* Redondea las esquinas */
+    border-radius: 16px;
+
+    /* Establece el ancho del contenedor */
+    width: 80%;
+
+    /* Evita que sea demasiado ancho en pantallas grandes */
+    max-width: 750px;
+
+    /* Mantiene el texto alineado a la izquierda */
+    text-align: left;
+
+    /* Añade una sombra suave alrededor del contenedor */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+
+    /* Evita que el padding aumente el ancho total */
+    box-sizing: border-box;
+}
+
+
+/* ===== TÍTULOS ===== */
+
+h1 {
+    /* Color cian para destacar los títulos */
+    color: #00e5ff;
+
+    /* Separa el título del contenido inferior */
+    margin-bottom: 15px;
+}
+
+
+
+/* ===== PÁRRAFOS ===== */
+
+.contenedor p {
+    /* Mejora la separación entre líneas */
+    line-height: 1.7;
+
+    /* Color gris claro para facilitar la lectura */
+    color: #cbd5e1;
+
+    /* Separa los párrafos */
+    margin-bottom: 15px;
+}
+
+
+/* ===== ENLACES ===== */
+
+.contenedor a {
+    /* Color cian para identificar los enlaces */
+    color: #00e5ff;
+
+    /* Elimina el subrayado predeterminado */
+    text-decoration: none;
+
+    /* Hace que el cambio de color sea suave */
+    transition: color 0.3s ease;
+}
+
+
+/* Cambia el color al pasar el ratón por encima */
+.contenedor a:hover {
+    /*:hover: es un estado que se activa cuando pasas el ratón por encima del enlace*/
+    color: #a78bfa;
+}
+
+/*.contenedor: selecciona el elemento HTML que tenga class="contenedor".
+
+a: selecciona los enlaces que hay dentro de ese contenedor. En HTML, los enlaces se crean con la etiqueta <a>.*/

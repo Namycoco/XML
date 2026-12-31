@@ -1,0 +1,88 @@
+
+body {
+    margin: 0;
+}
+
+/* ORGANIZAR LOS DOS CONTENEDORES */
+.pagina {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+    padding-top: 30px;
+}
+
+/* CONTENEDOR DE ARRIBA */
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 460px;
+    height: 225px;
+    border: 2px solid red;
+}
+
+/* CONTENEDOR DE ABAJO */
+.contenedor {
+    display: flex;
+    flex-direction: column-reverse;
+    width: 460px;
+    height: 225px;
+    border: 2px solid red;
+}
+
+/* ESTILO COMUN DE TODAS LAS CAJAS */
+.caja {
+    color: white;
+    text-align: center;
+}
+
+/* ANCHO DE LAS CAJAS DE ARRIBA */
+.container .caja {
+    width: 17px;
+}
+
+/* CAJAS DE ABAJO */
+.contenedor .caja {
+    flex: 1;
+}
+
+/* COLORES */
+.rojo {
+    background-color: #16b9a0;
+}
+
+.azul {
+    background-color: #3498db;
+}
+
+.morado {
+    background-color: #7952a0;
+}
+
+.oscuro {
+    background-color: #34495e;
+}
+
+.amarillo {
+    background-color: #f1c40f;
+}
+
+.naranja {
+    background-color: #e67e22;
+}
+
+.coral {
+    background-color: #e74c3c;
+}
+
+.gris {
+    background-color: #bdc3c7;
+}
+
+.verde {
+    background-color: #2ecc71;
+}
+
+.turquesa {
+    background-color: #16a085;
+}
